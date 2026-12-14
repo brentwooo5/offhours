@@ -7,7 +7,7 @@ import { I18nProvider } from "@/lib/i18n";
 import { SessionBridge } from "@/lib/identity";
 
 export const metadata: Metadata = {
-  title: "Offhours · 下班后",
+  title: "Offhours · 下班搭子",
   description: "Sign up for after-work club activities, run your club, and see how it's going.",
 };
 

@@ -31,3 +31,7 @@ tsconfig.tsbuildinfo
 # Uploaded images in local dev
 public/uploads/*
 !public/uploads/.gitkeep
+# Vercel CLI
+.vercel
+.env*
+!.env.example

@@ -1,4 +1,4 @@
-# Offhours · 下班后
+# Offhours · 下班搭子
 
 An after-work club platform for a company: colleagues find activities and sign up, club leaders run their clubs, admins see how it's all going. Chinese and English UI.
 

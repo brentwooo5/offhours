@@ -9,7 +9,7 @@ export type Lang = 'zh' | 'en';
 
 const BASE_DICT = {
   // brand + nav
-  brand: { zh: '下班后', en: 'Offhours' },
+  brand: { zh: '下班搭子', en: 'Offhours' },
   navDiscover: { zh: '发现', en: 'Discover' },
   navClubs: { zh: '社团', en: 'Clubs' },
   navManage: { zh: '管理', en: 'Manage' },
@@ -17,7 +17,7 @@ const BASE_DICT = {
   switchUser: { zh: '切换身份', en: 'Switch' },
   signIn: { zh: '登录', en: 'Sign in' },
   signOut: { zh: '退出登录', en: 'Sign out' },
-  signinTitle: { zh: '登录下班后', en: 'Sign in to Offhours' },
+  signinTitle: { zh: '登录下班搭子', en: 'Sign in to Offhours' },
   signinPublicDemo: { zh: '这是公开演示站，人人都能用管理员身份。你的改动每晚 4 点（北京时间）会被重置。', en: 'This is a public demo and anyone can sign in as admin. Changes reset every night at 04:00 China time.' },
   signinLead: { zh: '这是一个演示站点。选一个身份进去看看：每个身份能看到和能做的事情不一样。', en: 'This is a demo. Pick a persona to look around — each one sees and can do different things.' },
   personaMember: { zh: '员工', en: 'Member' },
