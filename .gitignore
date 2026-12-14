@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Database (contains real user data)
+db/*.db
+db/*.db-shm
+db/*.db-wal
+
+# User uploads
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Environment variables (real credentials)
+.env
+.env.local
+.env.*.local
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+
+# Misc
+.DS_Store
+*.pem
+
+# Embedded local Postgres (PGlite) data
+.pglite/
+# Uploaded images in local dev
+public/uploads/*
+!public/uploads/.gitkeep

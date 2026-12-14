@@ -1,0 +1,35 @@
+# One-command local stack: Postgres + the app. `docker compose up --build`, then open http://localhost:3000
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: offhours
+      POSTGRES_PASSWORD: offhours
+      POSTGRES_DB: offhours
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U offhours"]
+      interval: 2s
+      retries: 20
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgres://offhours:offhours@db:5432/offhours
+      DB_MIGRATE_ON_START: "1"
+      AUTH_SECRET: ${AUTH_SECRET:?set AUTH_SECRET (openssl rand -base64 32)}
+      NEXT_PUBLIC_BASE_URL: http://localhost:3000
+    volumes:
+      - uploads:/app/public/uploads
+
+volumes:
+  db-data:
+  uploads:
